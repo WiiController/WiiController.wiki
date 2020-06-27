@@ -1,6 +1,6 @@
 (These notes are from [JustinBis/wjoy-foohid](https://github.com/JustinBis/wjoy-foohid). I have not confirmed any of this myself, but I presume it is correct.)
 
-Unity games for Mac do not tend to support the Wii U Pro controller, since they use the XInput package. There is no application that emulates an Xbox controller for Mac.
+Unity games for Mac do not tend to support Wii controllers, since they use the XInput package. There is no application that emulates an Xbox controller for Mac.
 
 Working:
 
@@ -17,3 +17,7 @@ Not working:
  - Broforce
  - Monaco
  - Superhot
+
+## Emulate mouse and keyboard input
+
+If a game doesn't recognize your controllers, you can opt to have your controller [drive mouse and keyboard input] instead.
