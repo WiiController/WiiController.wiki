@@ -20,4 +20,4 @@ Not working:
 
 ## Emulate mouse and keyboard input
 
-If a game doesn't recognize your controllers, you can opt to have your controller [drive mouse and keyboard input] instead.
+If a game doesn't recognize your controllers, you can opt to have your controller [drive mouse and keyboard input](https://github.com/WiiController/WiiController/wiki/Driving-mouse-and-keyboard-input-with-Wii-controllers) instead.
