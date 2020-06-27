@@ -1,0 +1,3 @@
+Not all games support the gamepad type that WiiController provides. As an alternative, you can use your controllers to drive mouse and keyboard input. I have used [Joystick Mapper](https://apps.apple.com/ca/app/joystick-mapper/id528183797?mt=12) for this for years and it more or less just works. However, it does cost money. There is now also [JoyKeyMapper](https://apps.apple.com/ca/app/joykeymapper/id1511416593?mt=12), but I haven't tried it.
+
+In one of these or a similar application, you connect your Wii controller of choice and then map your controller buttons to keyboard keys, mouse buttons and mouse movements that a game can then interpret. As a bonus, you can now use your controller as a remote control for your Mac :)
