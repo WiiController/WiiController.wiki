@@ -1,3 +1,7 @@
+## Emulate mouse and keyboard input
+
+If a game doesn't recognize your controllers, you can opt to have them [drive mouse and keyboard input](https://github.com/WiiController/WiiController/wiki/Driving-mouse-and-keyboard-input-with-Wii-controllers) instead.
+
 ## List of working games
 
 (These notes are from [JustinBis/wjoy-foohid](https://github.com/JustinBis/wjoy-foohid). I have not confirmed any of this myself, but I presume it is correct.)
@@ -19,7 +23,3 @@ Not working:
  - Broforce
  - Monaco
  - Superhot
-
-## Emulate mouse and keyboard input
-
-If a game doesn't recognize your controllers, you can opt to have them [drive mouse and keyboard input](https://github.com/WiiController/WiiController/wiki/Driving-mouse-and-keyboard-input-with-Wii-controllers) instead.
